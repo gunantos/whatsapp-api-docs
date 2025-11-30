@@ -1,0 +1,131 @@
+:root {
+  --ifm-color-primary: #25d366;
+  --ifm-color-primary-dark: #1ebe57;
+  --ifm-color-primary-darker: #1cb350;
+  --ifm-color-primary-darkest: #179445;
+  --ifm-color-primary-light: #2dd777;
+  --ifm-color-primary-lighter: #3dd987;
+  --ifm-color-primary-lightest: #4ee197;
+  --ifm-code-font-size: 95%;
+}
+
+/* API Reference Styles */
+.api-endpoint {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.method {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  margin-right: 0.5rem;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.get {
+  background-color: #61affe;
+  color: white;
+}
+
+.post {
+  background-color: #49cc90;
+  color: white;
+}
+
+.put {
+  background-color: #fca130;
+  color: white;
+}
+
+.delete {
+  background-color: #f93e3e;
+  color: white;
+}
+
+.endpoint {
+  font-family: monospace;
+  background-color: #f4f4f4;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+/* Try It Out Styles */
+.try-it-out {
+  border: 1px solid #eaecef;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+.try-it-out .params,
+.try-it-out .body {
+  margin-bottom: 1rem;
+}
+
+.try-it-out .param {
+  margin-bottom: 0.5rem;
+}
+
+.try-it-out .param label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+.try-it-out .param input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #eaecef;
+  border-radius: 0.25rem;
+}
+
+.try-it-out button {
+  background-color: var(--ifm-color-primary);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.try-it-out button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.try-it-out .response {
+  margin-top: 1rem;
+}
+
+/* Status Indicator */
+.status-indicator {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.status-indicator.green {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-indicator.red {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.status-indicator.yellow {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-indicator.gray {
+  background-color: #e2e3e5;
+  color: #383d41;
+}
