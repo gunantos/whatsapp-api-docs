@@ -2,46 +2,54 @@
 sidebar_position: 1
 ---
 
-# Tutorial Intro
+# WhatsApp API Multi-User
 
-Let's discover **Docusaurus in less than 5 minutes**.
+Selamat datang di dokumentasi WhatsApp API Multi-User! API ini dibangun dengan TypeScript dan Baileys v7, menyediakan solusi lengkap untuk mengelola multiple session WhatsApp dengan mudah.
 
-## Getting Started
+## Fitur Utama
 
-Get started by **creating a new site**.
+### 📨 Pesan Lengkap
+- **Pesan Teks** - Kirim pesan teks biasa
+- **Pesan Media** - Gambar, video, audio, dokumen
+- **Pesan Interaktif** - Tombol, list, URL, call button
+- **Pesan Lokasi** - Kirim lokasi dengan peta
+- **Pesan Kontak** - Kirim kontak dengan vCard
+- **Pesan Poll** - Jajak pendapat dengan opsi
+- **Pesan Stiker** - Kirim stiker
+- **Pesan View Once** - Pesan yang hilang setelah dilihat
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+### 👥 Manajemen Grup
+- **Buat Grup** - Buat grup baru dengan peserta
+- **Kelola Anggota** - Tambah, hapus, promote, demote
+- **Pengaturan Grup** - Atur nama, deskripsi, pengumuman
+- **Fitur Grup Lanjutan** - Voting, catatan, acara, panggilan
 
-### What you'll need
+### 👤 Manajemen Profil
+- **Update Profil** - Nama, foto, status bio
+- **Profile Picture** - Upload dan hapus foto profil
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+### 📱 Status WhatsApp
+- **Status Teks** - Kirim status teks
+- **Status Media** - Kirim status dengan gambar/video
 
-## Generate a new site
+### 🔄 Fitur Real-time
+- **Presence Updates** - Typing, recording, online/offline
+- **Read Receipts** - Tanda pesan dibaca
+- **Message Reactions** - Beri reaksi emoji
 
-Generate a new Docusaurus site using the **classic template**.
+### 🚀 Fitur Lanjutan
+- **Newsletter/Channels** - Buat dan kelola newsletter
+- **Communities** - Kelola komunitas
+- **Business API** - Fitur khusus akun bisnis
+- **Privacy Settings** - Pengaturan privasi
+- **Payment Messages** - Pesan pembayaran
 
-The classic template will automatically be added to your project after you run the command:
+## Mulai Cepat
+
+### 1. Instalasi
 
 ```bash
-npm init docusaurus@latest my-website classic
-```
-
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
-
-The command also installs all necessary dependencies you need to run Docusaurus.
-
-## Start your site
-
-Run the development server:
-
-```bash
-cd my-website
-npm run start
-```
-
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
-
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
-
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+git clone https://github.com/username/whatsapp-api-ts.git
+cd whatsapp-api-ts
+npm install
+npm run build
